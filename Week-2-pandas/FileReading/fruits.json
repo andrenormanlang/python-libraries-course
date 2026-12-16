@@ -1,0 +1,17 @@
+[
+  {
+    "Fruit":"Apple",
+    "Amount":"3",
+    "Price":"30"
+  },
+  {
+    "Fruit":"Melon",
+    "Amount":"1",
+    "Price":"50"
+  },
+  {
+    "Fruit":"Strawberry",
+    "Amount":"20",
+    "Price":"20"
+  }
+]
