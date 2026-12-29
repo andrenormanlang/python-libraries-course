@@ -24,8 +24,12 @@ An early script version of Assignment 1 is in [`Assignment1/`](Assignment1/).
 | [`Week-2-pandas/`](Week-2-pandas/) | Series, DataFrames, reading CSV and JSON files, weekly temperature statistics for Swedish municipalities |
 | [`Week-3-numpy-matrices/`](Week-3-numpy-matrices/) | NumPy arrays and matrix operations |
 | [`week-4-exceptions/`](week-4-exceptions/) | Exception handling and common errors |
-| Week 6 | Image processing (notebook to be added) |
+| [`Week-6-image-processing/`](Week-6-image-processing/) | Image processing with OpenCV: color channels, thresholding, histograms, smoothing, edge detection, sharpening, morphology, connected components |
 | [`Week-7-nlp/`](Week-7-nlp/) | Course demo notebook. Natural language processing: text preprocessing, text representation (including BERT), sentiment classification with an SVM and a neural network |
+
+## Other files
+
+- [`plotdbscan.py`](plotdbscan.py): a helper function for plotting DBSCAN clustering results.
 
 ## Running the code
 
@@ -40,6 +44,8 @@ pip install ipykernel numpy pandas matplotlib scikit-learn nltk
 ```
 
 Then open a notebook in an editor with Jupyter support, such as VS Code or PyCharm, and select the `.venv` interpreter.
+
+The week 6 notebook was written for Google Colab and loads its images from Google Drive. The images are not in this repo, so change `path_SOURCE` and use your own images to run it. Outside Colab, it also needs `opencv-python`, and the `google.colab` lines must be removed.
 
 The week 7 notebook needs a few more packages:
 
