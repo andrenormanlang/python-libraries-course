@@ -23,7 +23,7 @@ An early script version of Assignment 1 is in [`Assignment1/`](Assignment1/).
 | [`Week-1-matplotlib/`](Week-1-matplotlib/) | Modules, the `math` library, line and scatter plots |
 | [`Week-2-pandas/`](Week-2-pandas/) | Series, DataFrames, reading CSV and JSON files, weekly temperature statistics for Swedish municipalities |
 | [`Week-3-numpy-matrices/`](Week-3-numpy-matrices/) | NumPy arrays and matrix operations |
-| [`week-4-exceptions/`](week-4-exceptions/) | Exception handling and common errors |
+| [`Week-4-exceptions/`](Week-4-exceptions/) | Exception handling and common errors |
 | [`Week-5-clustering-scikit/`](Week-5-clustering-scikit/) | Clustering with scikit-learn: K-means, silhouette scores, DBSCAN, image color segmentation |
 | [`Week-6-image-processing/`](Week-6-image-processing/) | Image processing with OpenCV: color channels, thresholding, histograms, smoothing, edge detection, sharpening, morphology, connected components |
 | [`Week-7-nlp/`](Week-7-nlp/) | Course demo notebook. Natural language processing: text preprocessing, text representation (including BERT), sentiment classification with an SVM and a neural network |
