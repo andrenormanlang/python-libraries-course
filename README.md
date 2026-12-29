@@ -24,6 +24,8 @@ An early script version of Assignment 1 is in [`Assignment1/`](Assignment1/).
 | [`Week-2-pandas/`](Week-2-pandas/) | Series, DataFrames, reading CSV and JSON files, weekly temperature statistics for Swedish municipalities |
 | [`Week-3-numpy-matrices/`](Week-3-numpy-matrices/) | NumPy arrays and matrix operations |
 | [`week-4-exceptions/`](week-4-exceptions/) | Exception handling and common errors |
+| Week 6 | Image processing (notebook to be added) |
+| [`Week-7-nlp/`](Week-7-nlp/) | Course demo notebook. Natural language processing: text preprocessing, text representation (including BERT), sentiment classification with an SVM and a neural network |
 
 ## Running the code
 
@@ -38,6 +40,13 @@ pip install ipykernel numpy pandas matplotlib scikit-learn nltk
 ```
 
 Then open a notebook in an editor with Jupyter support, such as VS Code or PyCharm, and select the `.venv` interpreter.
+
+The week 7 notebook needs a few more packages:
+
+```powershell
+pip install datasets spacy gensim tensorflow transformers sentence-transformers
+python -m spacy download en_core_web_sm
+```
 
 Run the weekly scripts from their own folder, because they load data files by relative path:
 
