@@ -40,7 +40,11 @@ pip install ipykernel numpy pandas matplotlib scikit-learn nltk
 
 Then open a notebook in an editor with Jupyter support, such as VS Code or PyCharm, and select the `.venv` interpreter.
 
-The week 6 notebook was written for Google Colab and loads its images from Google Drive. The images are not in this repo, so change `path_SOURCE` and use your own images to run it. Outside Colab, it also needs `opencv-python`, and the `google.colab` lines must be removed.
+The week 6 notebook runs both in Google Colab and locally. In Colab it loads its images from Google Drive, and locally from an `Images` folder next to the notebook. The images are not in this repo, so you need to add your own. Locally it also needs OpenCV:
+
+```powershell
+pip install opencv-python
+```
 
 The week 7 notebook needs a few more packages:
 
