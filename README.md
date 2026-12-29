@@ -8,13 +8,11 @@ Coursework for **D0040E Programming in Python: Standard and External Library Pac
 
 | Assignment | Notebook | Data | Main libraries |
 |---|---|---|---|
-| 1. Exploring the housing dataset | [Assignment 1 - Housing.ipynb](<Assignment 1 - Housing.ipynb>) | `housing.csv` (20,640 rows) | pandas, NumPy, matplotlib |
-| 2. Sentiment analysis of Spotify app reviews | [Assignment 2 - Spotify NLP.ipynb](<Assignment 2 - Spotify NLP.ipynb>) | `spotify.csv` (61,594 rows) | pandas, matplotlib, NLTK (VADER), scikit-learn |
+| 1. Exploring the housing dataset | [Assignment 1 - Housing.ipynb](<Assignment-1-housing/Assignment 1 - Housing.ipynb>) | `housing.csv` (20,640 rows) | pandas, NumPy, matplotlib |
+| 2. Sentiment analysis of Spotify app reviews | [Assignment 2 - Spotify NLP.ipynb](<Assignment-2-spotify-nlp/Assignment 2 - Spotify NLP.ipynb>) | `spotify.csv` (61,594 rows) | pandas, matplotlib, NLTK (VADER), scikit-learn |
 
 - **Assignment 1** answers ten questions about house values, house size and age, and demographics by distance to the ocean.
 - **Assignment 2** covers data quality, ratings, sentiment classification, changes over time, common phrases and topic modelling.
-
-An early script version of Assignment 1 is in [`Assignment1/`](Assignment1/).
 
 ## Weekly exercises
 
