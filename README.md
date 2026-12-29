@@ -28,10 +28,6 @@ An early script version of Assignment 1 is in [`Assignment1/`](Assignment1/).
 | [`Week-6-image-processing/`](Week-6-image-processing/) | Image processing with OpenCV: color channels, thresholding, histograms, smoothing, edge detection, sharpening, morphology, connected components |
 | [`Week-7-nlp/`](Week-7-nlp/) | Course demo notebook. Natural language processing: text preprocessing, text representation (including BERT), sentiment classification with an SVM and a neural network |
 
-## Other files
-
-- [`plotdbscan.py`](plotdbscan.py): a helper function for plotting DBSCAN clustering results.
-
 ## Running the code
 
 The notebooks were last run with Python 3.13. On Windows (PowerShell):
